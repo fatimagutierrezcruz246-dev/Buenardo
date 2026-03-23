@@ -1,0 +1,92 @@
+[
+  {
+    "id": "BUN-MN2IBXDU",
+    "fecha": "2026-03-23T01:28:45.763Z",
+    "estado": "pendiente_pago",
+    "cliente": {
+      "nombre": "Fatima",
+      "email": "gutierrezcruzfatima59@gmail.com"
+    },
+    "items": [
+      {
+        "nombre": "Super Buenardo",
+        "precio": 27,
+        "cantidad": 1
+      }
+    ],
+    "total": 27,
+    "metodoPago": "mercadopago"
+  },
+  {
+    "id": "BUN-MN2IA3FZ",
+    "fecha": "2026-03-23T01:27:20.303Z",
+    "estado": "pendiente_pago",
+    "cliente": {
+      "nombre": "Fatima",
+      "email": "gutierrezcruzfatima59@gmail.com"
+    },
+    "items": [
+      {
+        "nombre": "Super Buenardo",
+        "precio": 27,
+        "cantidad": 1
+      }
+    ],
+    "total": 27,
+    "metodoPago": "mercadopago"
+  },
+  {
+    "id": "BUN-MN2IA1MU",
+    "fecha": "2026-03-23T01:27:17.958Z",
+    "estado": "pendiente_pago",
+    "cliente": {
+      "nombre": "Fatima",
+      "email": "gutierrezcruzfatima59@gmail.com"
+    },
+    "items": [
+      {
+        "nombre": "Super Buenardo",
+        "precio": 27,
+        "cantidad": 1
+      }
+    ],
+    "total": 27,
+    "metodoPago": "mercadopago"
+  },
+  {
+    "id": "BUN-MN2I7J7Q",
+    "fecha": "2026-03-23T01:25:20.774Z",
+    "estado": "pendiente_pago",
+    "cliente": {
+      "nombre": "Fatima",
+      "email": "gutierrezcruzfatima59@gmail.com"
+    },
+    "items": [
+      {
+        "nombre": "Bacon Burger",
+        "precio": 19,
+        "cantidad": 1
+      }
+    ],
+    "total": 19,
+    "metodoPago": "mercadopago"
+  },
+  {
+    "id": "BUN-MN2I7GXO",
+    "fecha": "2026-03-23T01:25:17.820Z",
+    "estado": "pendiente_pago",
+    "cliente": {
+      "nombre": "Fatima",
+      "email": "gutierrezcruzfatima59@gmail.com"
+    },
+    "items": [
+      {
+        "nombre": "Bacon Burger",
+        "precio": 19,
+        "cantidad": 1
+      }
+    ],
+    "total": 19,
+    "metodoPago": "mercadopago"
+  }
+]

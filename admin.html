@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Buenardo | Admin</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<!-- ==================== LOGIN ==================== -->
+<div id="login-screen" class="login-screen">
+     <div class="login-particles"></div>
+     <div class="login-card">
+          <div class="login-logo">BUEN<span>ARDO</span></div>
+          <p class="login-sub">Panel de Administrador</p>
+          <div id="login-error" class="login-error hide">
+               <i class="fas fa-exclamation-circle"></i> Contraseña incorrecta
+          </div>
+          <form id="login-form">
+               <div class="login-field">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="login-pass" placeholder="Contraseña" autocomplete="off">
+                    <button type="button" id="btn-ver-pass" tabindex="-1">
+                         <i class="fas fa-eye" id="icon-ojo"></i>
+                    </button>
+               </div>
+               <button type="submit" class="btn-login">
+                    Ingresar <i class="fas fa-arrow-right"></i>
+               </button>
+          </form>
+     </div>
+</div>
+
+<!-- ==================== DASHBOARD ==================== -->
+<div id="dashboard" class="dashboard hide">
+
+     <!-- Header -->
+     <header class="admin-header">
+          <div class="admin-logo">BUEN<span>ARDO</span> <span class="admin-badge">ADMIN</span></div>
+          <div class="header-right">
+               <div class="conexion-dot" id="conexion-dot" title="Tiempo real activo"></div>
+               <span class="header-fecha" id="header-fecha"></span>
+               <button id="btn-logout" class="btn-logout">
+                    <i class="fas fa-sign-out-alt"></i> Salir
+               </button>
+          </div>
+     </header>
+
+     <!-- Stats animados -->
+     <div class="stats-bar">
+          <div class="stat-card" style="--accent:#F5C518">
+               <div class="stat-icon"><i class="fas fa-receipt"></i></div>
+               <div class="stat-info">
+                    <span id="stat-total" class="stat-num" data-target="0">0</span>
+                    <span class="stat-label">Pedidos hoy</span>
+               </div>
+               <div class="stat-glow"></div>
+          </div>
+          <div class="stat-card" style="--accent:#f97316">
+               <div class="stat-icon"><i class="fas fa-fire"></i></div>
+               <div class="stat-info">
+                    <span id="stat-nuevos" class="stat-num" data-target="0">0</span>
+                    <span class="stat-label">Nuevos</span>
+               </div>
+               <div class="stat-glow"></div>
+          </div>
+          <div class="stat-card" style="--accent:#3b82f6">
+               <div class="stat-icon"><i class="fas fa-blender"></i></div>
+               <div class="stat-info">
+                    <span id="stat-preparando" class="stat-num" data-target="0">0</span>
+                    <span class="stat-label">Preparando</span>
+               </div>
+               <div class="stat-glow"></div>
+          </div>
+          <div class="stat-card" style="--accent:#22c55e">
+               <div class="stat-icon"><i class="fas fa-coins"></i></div>
+               <div class="stat-info">
+                    <span id="stat-ingresos" class="stat-num">S/ 0.00</span>
+                    <span class="stat-label">Ingresos hoy</span>
+               </div>
+               <div class="stat-glow"></div>
+          </div>
+          <div class="stat-card" style="--accent:#a855f7">
+               <div class="stat-icon"><i class="fas fa-check-double"></i></div>
+               <div class="stat-info">
+                    <span id="stat-entregados" class="stat-num" data-target="0">0</span>
+                    <span class="stat-label">Entregados</span>
+               </div>
+               <div class="stat-glow"></div>
+          </div>
+     </div>
+
+     <!-- Gráficos -->
+     <div class="charts-section">
+          <div class="chart-card" style="--grad1:#F5C518;--grad2:#f97316">
+               <div class="chart-header">
+                    <h3><i class="fas fa-chart-bar"></i> Pedidos por hora</h3>
+               </div>
+               <canvas id="chart-horas"></canvas>
+          </div>
+          <div class="chart-card" style="--grad1:#3b82f6;--grad2:#a855f7">
+               <div class="chart-header">
+                    <h3><i class="fas fa-chart-pie"></i> Método de pago</h3>
+               </div>
+               <canvas id="chart-metodos"></canvas>
+          </div>
+          <div class="chart-card" style="--grad1:#22c55e;--grad2:#3b82f6">
+               <div class="chart-header">
+                    <h3><i class="fas fa-chart-line"></i> Ingresos por estado</h3>
+               </div>
+               <canvas id="chart-estados"></canvas>
+          </div>
+     </div>
+
+     <!-- Controles: filtros + vista + exportar -->
+     <div class="controls-bar">
+          <div class="filtros-admin" id="filtros-admin">
+               <button class="filtro-admin active" data-filtro="todos">Todos <span id="f-todos" class="filtro-count">0</span></button>
+               <button class="filtro-admin" data-filtro="nuevo"><i class="fas fa-bell"></i> Nuevos <span id="f-nuevo" class="filtro-count">0</span></button>
+               <button class="filtro-admin" data-filtro="preparando"><i class="fas fa-fire"></i> Preparando <span id="f-preparando" class="filtro-count">0</span></button>
+               <button class="filtro-admin" data-filtro="listo"><i class="fas fa-check"></i> Listos <span id="f-listo" class="filtro-count">0</span></button>
+               <button class="filtro-admin" data-filtro="entregado"><i class="fas fa-motorcycle"></i> Entregados <span id="f-entregado" class="filtro-count">0</span></button>
+               <button class="filtro-admin" data-filtro="cancelado"><i class="fas fa-times"></i> Cancelados <span id="f-cancelado" class="filtro-count">0</span></button>
+          </div>
+          <div class="export-view-btns">
+               <div class="view-toggle">
+                    <button class="btn-view active" id="btn-view-cards" title="Vista tarjetas"><i class="fas fa-th-large"></i></button>
+                    <button class="btn-view" id="btn-view-tabla" title="Vista tabla"><i class="fas fa-table"></i></button>
+               </div>
+               <button class="btn-export btn-excel" id="btn-excel">
+                    <i class="fas fa-file-excel"></i> Excel
+               </button>
+               <button class="btn-export btn-pdf" id="btn-pdf">
+                    <i class="fas fa-file-pdf"></i> PDF
+               </button>
+          </div>
+     </div>
+
+     <!-- Contenido: tarjetas -->
+     <div class="pedidos-wrapper" id="view-cards">
+          <div id="pedidos-lista" class="pedidos-lista">
+               <div class="empty-state">
+                    <i class="fas fa-receipt"></i>
+                    <p>No hay pedidos aún</p>
+               </div>
+          </div>
+     </div>
+
+     <!-- Contenido: tabla -->
+     <div class="pedidos-wrapper hide" id="view-tabla">
+          <div class="tabla-wrapper">
+               <table class="pedidos-table" id="pedidos-table">
+                    <thead>
+                         <tr>
+                              <th>#</th>
+                              <th>ID</th>
+                              <th>Hora</th>
+                              <th>Cliente</th>
+                              <th>Pedido</th>
+                              <th>Total</th>
+                              <th>Pago</th>
+                              <th>Estado</th>
+                              <th>Acciones</th>
+                         </tr>
+                    </thead>
+                    <tbody id="tabla-body"></tbody>
+               </table>
+          </div>
+     </div>
+
+</div>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

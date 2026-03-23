@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Buenardo | Burgers</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="css/estilos.css">
+     <link rel="stylesheet" href="css/carrito.css">
+</head>
+<body>
+
+<!-- ALERTA -->
+<div id="alerta" class="alerta hide">
+     <i class="fas fa-check-circle"></i>
+     <span id="alerta-msg">Mensaje enviado</span>
+</div>
+<div id="alerta-error" class="alerta alerta-error hide">
+     <i class="fas fa-times-circle"></i>
+     <span>Por favor completa todos los campos.</span>
+</div>
+
+
+<!-- ==================== NAVBAR ==================== -->
+<header id="navbar">
+     <div class="nav-logo">
+          <span class="logo-texto">BUEN<span class="logo-acento">ARDO</span></span>
+     </div>
+
+     <nav class="nav-links" id="navLinks">
+          <i class="fas fa-times" id="btnCerrar"></i>
+          <ul>
+               <li><a href="#inicio">Inicio</a></li>
+               <li><a href="#menu">Menú</a></li>
+               <li><a href="#nosotros">Nosotros</a></li>
+               <li><a href="#contacto">Contacto</a></li>
+          </ul>
+          <div class="nav-social">
+               <a href="#"><i class="fab fa-instagram"></i></a>
+               <a href="#"><i class="fab fa-facebook-f"></i></a>
+               <a href="#"><i class="fab fa-tiktok"></i></a>
+          </div>
+     </nav>
+
+     <i class="fas fa-bars" id="btnAbrir"></i>
+</header>
+
+
+<!-- ==================== HERO ==================== -->
+<section id="inicio" class="hero">
+     <div class="hero-overlay"></div>
+     <div class="hero-content">
+          <p class="hero-sub">Bienvenido a</p>
+          <h1 class="hero-titulo">BUEN<span>ARDO</span></h1>
+          <p class="hero-desc">Las hamburguesas más brutales de la ciudad.<br>Hechas con carne real, sabor real.</p>
+          <div class="hero-btns">
+               <a href="#menu" class="btn btn-primary">Ver Menú <i class="fas fa-arrow-right"></i></a>
+               <a href="#contacto" class="btn btn-outline">Hacer Pedido <i class="fas fa-shopping-bag"></i></a>
+          </div>
+          <div class="hero-stats">
+               <div class="stat">
+                    <span class="stat-num">+5K</span>
+                    <span class="stat-label">Clientes felices</span>
+               </div>
+               <div class="stat">
+                    <span class="stat-num">6</span>
+                    <span class="stat-label">Categorías</span>
+               </div>
+               <div class="stat">
+                    <span class="stat-num">20'</span>
+                    <span class="stat-label">Entrega express</span>
+               </div>
+          </div>
+     </div>
+     <div class="hero-badge">
+          <span>🔥 HOT</span>
+          <p>Oferta del día</p>
+     </div>
+</section>
+
+
+<!-- ==================== BANDA ANIMADA ==================== -->
+<div class="banda">
+     <div class="banda-track">
+          <span>🍔 BURGERS</span>
+          <span>🔥 PARRILLA</span>
+          <span>🍟 PAPAS</span>
+          <span>🥤 BEBIDAS</span>
+          <span>⚡ DELIVERY</span>
+          <span>🍔 BURGERS</span>
+          <span>🔥 PARRILLA</span>
+          <span>🍟 PAPAS</span>
+          <span>🥤 BEBIDAS</span>
+          <span>⚡ DELIVERY</span>
+          <span>🍔 BURGERS</span>
+          <span>🔥 PARRILLA</span>
+          <span>🍟 PAPAS</span>
+          <span>🥤 BEBIDAS</span>
+          <span>⚡ DELIVERY</span>
+     </div>
+</div>
+
+
+<!-- ==================== MENÚ ==================== -->
+<section id="menu">
+     <div class="section-header">
+          <p class="section-sub">Lo que más pedimos</p>
+          <h2 class="section-titulo">NUESTRO MENÚ</h2>
+          <div class="linea"></div>
+     </div>
+
+     <!-- Filtros -->
+     <div class="filtros">
+          <button class="filtro-btn active" data-filtro="todos">Todos</button>
+          <button class="filtro-btn" data-filtro="burgers">🍔 Burgers</button>
+          <button class="filtro-btn" data-filtro="alitas">🍗 Alitas</button>
+          <button class="filtro-btn" data-filtro="salchipapas">🍟 Salchipapas</button>
+          <button class="filtro-btn" data-filtro="chaufa">🍚 Chaufa</button>
+          <button class="filtro-btn" data-filtro="mostrito">📦 Mostrito</button>
+          <button class="filtro-btn" data-filtro="bebidas">🥤 Bebidas</button>
+     </div>
+
+     <div class="menu-grid">
+
+          <!-- ===== BURGERS ===== -->
+          <div class="burger-card" data-categoria="burgers">
+               <div class="card-img-wrap">
+                    <div class="card-img">
+                         <img src="img/Burgers/Bacon.png" alt="Bacon Burger">
+                    </div>
+                    <span class="badge-categoria">🍔 Burger</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>Bacon Burger</h3>
+                         <span class="precio">S/ 19.00</span>
+                    </div>
+                    <p>Pan brioche, carne de res, tocino ahumado, queso cheddar y salsa especial Buenardo.</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+          <div class="burger-card" data-categoria="burgers">
+               <div class="card-img-wrap">
+                    <div class="card-img">
+                         <img src="img/Burgers/La_crunch.png" alt="La Crunch">
+                    </div>
+                    <span class="badge-categoria">🍔 Burger</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>La Crunch</h3>
+                         <span class="precio">S/ 17.00</span>
+                    </div>
+                    <p>Pan brioche, filete de pollo crujiente, lechuga fresca, tomate y mayonesa de la casa.</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+          <div class="burger-card" data-categoria="burgers">
+               <div class="card-img-wrap">
+                    <div class="card-img">
+                         <img src="img/Burgers/Super_Buenardo.png" alt="Super Buenardo">
+                    </div>
+                    <span class="badge-popular">⭐ Popular</span>
+                    <span class="badge-categoria">🍔 Burger</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>Super Buenardo</h3>
+                         <span class="precio">S/ 27.00</span>
+                    </div>
+                    <p>Doble carne de res, doble queso americano, cebolla caramelizada, tocino y salsa BBQ.</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+          <!-- ===== ALITAS ===== -->
+          <div class="burger-card" data-categoria="alitas">
+               <div class="card-img-wrap">
+                    <div class="card-img">
+                         <img src="img/Alitas/BBq.png" alt="Alitas BBQ">
+                    </div>
+                    <span class="badge-categoria">🍗 Alitas</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>Alitas BBQ</h3>
+                         <span class="precio">S/ 20.00</span>
+                    </div>
+                    <p>7 Alitas de pollo bañadas en salsa BBQ ahumada, acompañadas de papas fritas crujientes y su cremas de la casa</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+          <div class="burger-card" data-categoria="alitas">
+               <div class="card-img-wrap">
+                    <div class="card-img">
+                         <img src="img/Alitas/Maracuya.png" alt="Alitas Maracuyá">
+                    </div>
+                    <span class="badge-categoria">🍗 Alitas</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>Alitas Maracuyá</h3>
+                         <span class="precio">S/ 20.00</span>
+                    </div>
+                    <p>7 Alitas glaseadas con salsa de maracuyá agridulce y papas fritas al estilo Buenardo y su cremas de la casa</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+          <div class="burger-card" data-categoria="alitas">
+               <div class="card-img-wrap">
+                    <div class="card-img">
+                         <img src="img/Alitas/BBq_picante.png" alt="Alitas BBQ Picante">
+                    </div>
+                    <span class="badge-popular">🔥 Picante</span>
+                    <span class="badge-categoria">🍗 Alitas</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>Alitas BBQ Picante</h3>
+                         <span class="precio">S/ 20.00</span>
+                    </div>
+                    <p>7 Alitas en salsa BBQ con toque picante, acompañadas de papas. Solo para valientes.</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+          <div class="burger-card" data-categoria="alitas">
+               <div class="card-img-wrap">
+                    <div class="card-img">
+                         <img src="img/Alitas_Extras/Alitas_Extras.png" alt="Alitas Extra Salsa">
+                    </div>
+                    <span class="badge-categoria">🍗 Alitas</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>Alitas Extra Salsa</h3>
+                         <span class="precio">S/ 2.00</span>
+                    </div>
+                    <p>1 unidad de alita (CUALQUIER SABOR)</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+          <!-- ===== SALCHIPAPAS ===== -->
+          <div class="burger-card" data-categoria="salchipapas">
+               <div class="card-img-wrap">
+                    <div class="card-img">
+                         <img src="img/Salchipapa/Salchipapa.png" alt="Salchipapa">
+                    </div>
+                    <span class="badge-categoria">🍟 Salchipapa</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>Salchipapa</h3>
+                         <span class="precio">S/ 14.00</span>
+                    </div>
+                    <p>Papas fritas doradas con salchicha buenarda, kétchup, mostaza y mayonesa de la casa.</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+          <div class="burger-card" data-categoria="salchipapas">
+               <div class="card-img-wrap">
+                    <div class="card-img">
+                         <img src="img/Salchipollo/Salchipollo_crunch.png" alt="Salchipollo Crunch">
+                    </div>
+                    <span class="badge-popular">⭐ Popular</span>
+                    <span class="badge-categoria">🍟 Salchipapa</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>Salchipollo Crunch</h3>
+                         <span class="precio">S/ 20.00</span>
+                    </div>
+                    <p>Filete de pollo , con salchicha ahumada acompañada con papas buenardo y su cremas de la casa.</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+          <!-- ===== CHAUFA ===== -->
+          <div class="burger-card" data-categoria="chaufa">
+               <div class="card-img-wrap">
+                    <div class="card-img">
+                         <img src="img/Chaufa/Chaufa_Alone.png" alt="Chaufa Clásico">
+                    </div>
+                    <span class="badge-categoria">🍚 Chaufa</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>Chaufa Alone</h3>
+                         <span class="precio">S/ 12.00</span>
+                    </div>
+                    <p>Arroz chaufa con su frijolito chino y especies orientales</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+          <div class="burger-card" data-categoria="chaufa">
+               <div class="card-img-wrap">
+                    <div class="card-img">
+                         <img src="img/Chaufa/Chaufa_con_Salchicha_Ahumada.png" alt="Chaufa con Salchicha">
+                    </div>
+                    <span class="badge-categoria">🍚 Chaufa</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>Chaufa con Salchicha Ahumada</h3>
+                         <span class="precio">S/ 15.00</span>
+                    </div>
+                    <p>Arroz chaufa + Salchicha Ahumada + cremas de la casa.</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+          <div class="burger-card" data-categoria="chaufa">
+               <div class="card-img-wrap">
+                    <div class="card-img">
+                         <img src="img/Chaufa/Arroz_Chaufa_de_pollo.png" alt="Chaufa de Pollo">
+                    </div>
+                    <span class="badge-popular">⭐ Popular</span>
+                    <span class="badge-categoria">🍚 Chaufa</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>Arroz chaufa de Pollo</h3>
+                         <span class="precio">S/ 16.00</span>
+                    </div>
+                    <p>Arroz chaufa con toques orientales, con trozos de pollo.</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+          <!-- ===== MOSTRITO ===== -->
+          <div class="burger-card" data-categoria="mostrito">
+               <div class="card-img-wrap">
+                    <div class="card-img">
+                         <img src="img/Mostrito/Mostrito_crunch.png" alt="Mostrito Crunch">
+                    </div>
+                    <span class="badge-popular">🔥 Combo</span>
+                    <span class="badge-categoria">📦 Mostrito</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>Mostrito Crunch</h3>
+                         <span class="precio">S/ 20.00</span>
+                    </div>
+                    <p>Deliciosa porción de Chaufa+ 4 alitas broster + papas + cremas de la casa.</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+          <div class="burger-card" data-categoria="mostrito">
+               <div class="card-img-wrap">
+                    <div class="card-img">
+                         <img src="img/Mostrito/Mostrito_BBq.png" alt="Mostrito BBQ">
+                    </div>
+                    <span class="badge-popular">🔥 Combo</span>
+                    <span class="badge-categoria">📦 Mostrito</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>Mostrito BBQ(Picante o sin picar)</h3>
+                         <span class="precio">S/ 20.00</span>
+                    </div>
+                    <p>Deliciosa porción de chaufa + 4 alitas BBQ + papas + cremas de la casa.</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+          <!-- ===== BEBIDAS ===== -->
+          <div class="burger-card" data-categoria="bebidas">
+               <div class="card-img-wrap">
+                    <div class="card-img card-img-bebida">
+                         <img src="img/Gaseosas/Coca_cola.png" alt="Coca Cola">
+                    </div>
+                    <span class="badge-categoria">🥤 Bebida</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>Coca Cola</h3>
+                         <span class="precio">S/ 5.00</span>
+                    </div>
+                    <p>Coca Cola 500ml botella personal. El clásico para acompañar tu pedido Buenardo.</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+          <div class="burger-card" data-categoria="bebidas">
+               <div class="card-img-wrap">
+                    <div class="card-img card-img-bebida">
+                         <img src="img/Gaseosas/Inka_cola.png" alt="Inca Kola">
+                    </div>
+                    <span class="badge-categoria">🥤 Bebida</span>
+               </div>
+               <div class="card-info">
+                    <div class="card-top">
+                         <h3>Inca Kola</h3>
+                         <span class="precio">S/ 5.00</span>
+                    </div>
+                    <p>Inca Kola 500ml botella personal. La bebida del sabor peruano en cada mordida.</p>
+                    <button class="btn-agregar"><i class="fas fa-plus"></i> Agregar</button>
+               </div>
+          </div>
+
+     </div>
+</section>
+
+
+<!-- ==================== NOSOTROS ==================== -->
+<section id="nosotros">
+     <div class="nosotros-contenido">
+          <div class="nosotros-texto">
+               <p class="section-sub">¿Por qué elegirnos?</p>
+               <h2 class="section-titulo">SOMOS <span>BUENARDO</span></h2>
+               <p class="nosotros-desc">Nacimos con una misión simple: hacer las hamburguesas más honestas y sabrosas de la ciudad. Sin secretos — solo buena carne, pan fresco y recetas que te hacen volver.</p>
+
+               <div class="features">
+                    <div class="feature">
+                         <i class="fas fa-fire-alt"></i>
+                         <div>
+                              <h4>Parrilla artesanal</h4>
+                              <p>Cada burger se cocina al momento en nuestra parrilla de leña.</p>
+                         </div>
+                    </div>
+                    <div class="feature">
+                         <i class="fas fa-leaf"></i>
+                         <div>
+                              <h4>Ingredientes frescos</h4>
+                              <p>Seleccionamos los mejores ingredientes cada mañana.</p>
+                         </div>
+                    </div>
+                    <div class="feature">
+                         <i class="fas fa-motorcycle"></i>
+                         <div>
+                              <h4>Delivery express</h4>
+                              <p>Tu pedido en casa en menos de 20 minutos, caliente.</p>
+                         </div>
+                    </div>
+                    <div class="feature">
+                         <i class="fas fa-award"></i>
+                         <div>
+                              <h4>Recetas propias</h4>
+                              <p>Salsas y combinaciones únicas que no encontrarás en otro lado.</p>
+                         </div>
+                    </div>
+               </div>
+          </div>
+
+          <div class="nosotros-visual">
+               <div class="visual-card big">
+                    <div class="visual-placeholder">
+                         <i class="fas fa-hamburger"></i>
+                         <p>Foto del local</p>
+                    </div>
+               </div>
+               <div class="visual-card small top">
+                    <div class="visual-placeholder">
+                         <i class="fas fa-fire"></i>
+                         <p>Parrilla</p>
+                    </div>
+               </div>
+               <div class="visual-card small bottom">
+                    <div class="visual-placeholder">
+                         <i class="fas fa-users"></i>
+                         <p>Equipo</p>
+                    </div>
+               </div>
+          </div>
+     </div>
+</section>
+
+
+<!-- ==================== TESTIMONIOS ==================== -->
+<section id="testimonios">
+     <div class="section-header light">
+          <p class="section-sub">Lo que dicen de nosotros</p>
+          <h2 class="section-titulo">OPINIONES</h2>
+          <div class="linea"></div>
+     </div>
+
+     <div class="testimonios-grid">
+          <div class="testimonio-card">
+               <div class="estrellas">★★★★★</div>
+               <p>"La Super Buenardo es literalmente la mejor hamburguesa que he comido. El pan brioche y la doble carne… brutal."</p>
+               <div class="autor">
+                    <div class="autor-avatar">JM</div>
+                    <span>Juan M. — Lima</span>
+               </div>
+          </div>
+          <div class="testimonio-card destacado">
+               <div class="estrellas">★★★★★</div>
+               <p>"El delivery llegó en 18 minutos y la burger estaba caliente como si acabara de salir de la parrilla. Increíble."</p>
+               <div class="autor">
+                    <div class="autor-avatar">SR</div>
+                    <span>Sara R. — Miraflores</span>
+               </div>
+          </div>
+          <div class="testimonio-card">
+               <div class="estrellas">★★★★★</div>
+               <p>"La Huevarda con papas buenardas es mi combo favorito. Pido todos los viernes. No falla nunca."</p>
+               <div class="autor">
+                    <div class="autor-avatar">CP</div>
+                    <span>Carlos P. — San Isidro</span>
+               </div>
+          </div>
+     </div>
+</section>
+
+
+<!-- ==================== CONTACTO ==================== -->
+<section id="contacto">
+     <div class="section-header">
+          <p class="section-sub">Escríbenos</p>
+          <h2 class="section-titulo">HACER UN PEDIDO</h2>
+          <div class="linea"></div>
+     </div>
+
+     <div class="contacto-wrapper">
+          <div class="contacto-info">
+               <h3>¿Dónde estamos?</h3>
+               <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Av. Principal 123, Lima, Perú</span>
+               </div>
+               <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Lun – Dom: 12:00 pm – 11:00 pm</span>
+               </div>
+               <div class="info-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>+51 999 888 777</span>
+               </div>
+               <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>hola@buenardo.pe</span>
+               </div>
+               <div class="social-contacto">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+               </div>
+          </div>
+
+          <form id="formulario" class="contacto-form">
+               <div class="form-row">
+                    <div class="form-group">
+                         <label for="nombre">Nombre</label>
+                         <input type="text" id="nombre" placeholder="Tu nombre" autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                         <label for="telefono">Teléfono</label>
+                         <input type="tel" id="telefono" placeholder="999 000 111" autocomplete="off">
+                    </div>
+               </div>
+               <div class="form-group">
+                    <label for="pedido">Tu pedido o mensaje</label>
+                    <textarea id="pedido" rows="5" placeholder="Ej: 2x La Mixta, 1x Super Buenardo con papas — dirección de entrega..."></textarea>
+               </div>
+               <button type="submit" class="btn btn-primary btn-full">
+                    Enviar pedido <i class="fas fa-paper-plane"></i>
+               </button>
+          </form>
+     </div>
+</section>
+
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+     <div class="footer-top">
+          <div class="footer-logo">
+               <span>BUEN<span class="logo-acento">ARDO</span></span>
+               <p>Las burgers más buenardas de la ciudad.</p>
+          </div>
+          <div class="footer-links">
+               <h4>Navegación</h4>
+               <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+               </ul>
+          </div>
+          <div class="footer-links">
+               <h4>Horarios</h4>
+               <ul>
+                    <li>Lunes – Viernes</li>
+                    <li>12:00 pm – 10:00 pm</li>
+                    <li>Sábado – Domingo</li>
+                    <li>11:00 am – 11:00 pm</li>
+               </ul>
+          </div>
+          <div class="footer-social">
+               <h4>Síguenos</h4>
+               <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+               </div>
+          </div>
+     </div>
+     <div class="footer-bottom">
+          <p>© 2025 Buenardo Burgers. Todos los derechos reservados.</p>
+     </div>
+</footer>
+
+<!-- BOTÓN SCROLL TOP -->
+<button id="btn-top" aria-label="Ir arriba">
+     <i class="fas fa-arrow-up"></i>
+</button>
+
+
+<!-- ==================== CARRITO FLOTANTE ==================== -->
+<button id="btn-carrito-flotante" class="btn-carrito-flotante" aria-label="Ver carrito">
+     <i class="fas fa-shopping-cart"></i>
+     <span id="carrito-badge" class="carrito-badge hide">0</span>
+</button>
+
+<!-- ==================== PANEL CARRITO ==================== -->
+<div id="panel-carrito" class="carrito-panel hide">
+     <div class="carrito-header">
+          <h3><i class="fas fa-shopping-cart"></i> Tu Pedido</h3>
+          <button id="btn-cerrar-carrito" class="btn-cerrar-carrito" aria-label="Cerrar carrito">
+               <i class="fas fa-times"></i>
+          </button>
+     </div>
+
+     <div id="carrito-items" class="carrito-items">
+          <div class="carrito-vacio">
+               <i class="fas fa-shopping-basket"></i>
+               Tu carrito está vacío
+          </div>
+     </div>
+
+     <div class="carrito-footer">
+
+          <!-- Total siempre visible -->
+          <div class="carrito-total-row">
+               <span class="carrito-total-label">Total</span>
+               <span id="carrito-total-monto" class="carrito-total-monto">S/ 0.00</span>
+          </div>
+
+          <!-- Tabs de método de pago -->
+          <div class="pago-tabs">
+               <button class="pago-tab active" data-tab="mp">
+                    <i class="fas fa-credit-card"></i> Tarjeta
+               </button>
+               <button class="pago-tab" data-tab="yape">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Yape_logo.svg/200px-Yape_logo.svg.png" alt="Yape" style="height:16px;"> Yape
+               </button>
+          </div>
+
+          <!-- Tab: Mercado Pago -->
+          <div id="tab-mp" class="tab-content">
+               <div class="carrito-campos">
+                    <input type="text"  id="carrito-nombre" placeholder="Tu nombre" autocomplete="off">
+                    <input type="email" id="carrito-email"  placeholder="Tu correo (requerido)" autocomplete="off">
+               </div>
+               <button id="btn-pagar" class="btn-pagar btn-pagar-vacio" disabled>
+                    Pagar con Mercado Pago <i class="fas fa-credit-card"></i>
+               </button>
+               <p class="carrito-metodos">
+                    <i class="fas fa-lock"></i> Visa · Mastercard · PagoEfectivo
+               </p>
+          </div>
+
+          <!-- Tab: Yape -->
+          <div id="tab-yape" class="tab-content hide">
+               <div class="yape-box">
+                    <img id="yape-qr-img" src="" alt="QR Yape" class="yape-qr-img">
+                    <div class="yape-datos">
+                         <p class="yape-numero"><i class="fas fa-mobile-alt"></i> 921 837 558</p>
+                         <p class="yape-monto-label">Monto a pagar:</p>
+                         <p id="yape-monto" class="yape-monto-valor">S/ 0.00</p>
+                    </div>
+               </div>
+               <ol class="yape-pasos">
+                    <li>Abre tu app de <strong>Yape</strong></li>
+                    <li>Escanea el QR o busca el número <strong>921 837 558</strong></li>
+                    <li>Paga el monto exacto</li>
+                    <li>Presiona el botón de abajo y envía tu comprobante</li>
+               </ol>
+               <button id="btn-whatsapp" class="btn-whatsapp btn-pagar-vacio" disabled>
+                    <i class="fab fa-whatsapp"></i> Enviar comprobante por WhatsApp
+               </button>
+          </div>
+
+     </div>
+</div>
+
+<!-- Overlay -->
+<div id="overlay-carrito" class="carrito-overlay hide"></div>
+
+<script src="js/app.js"></script>
+
+<script src="js/carrito.js"></script>
+</body>
+</html>
